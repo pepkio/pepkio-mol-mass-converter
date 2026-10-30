@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Python client for Pepkio mol-mass-converter."""
 
 from .client import PepkioClient

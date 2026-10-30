@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Command-line interface for pepkio-mol-mass-converter."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """HTTP client for the Pepkio mol-mass-converter tool."""
 
 from __future__ import annotations
