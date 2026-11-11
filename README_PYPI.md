@@ -87,3 +87,5 @@ Pepkio (https://www.pepkio.com/) develops software tools and provides bioinforma
 # Keywords
 
 molecular mass converter, OD260 to ng/uL, NanoDrop API, DNA RNA protein conversion, dsDNA nM calculator, protein mg/mL to uM, A260 A280 purity, batch spectrophotometer, nucleic acid extinction, pepkio-mol-mass-converter, Pepkio tools API, laboratory calculation automation, converter batch purity modes, sequence extinction coefficient, REST API molecular mass, notebook-ready quantification, run Pepkio mol mass converter from Python, API-based NanoDrop batch conversion, interpret DNA purity ratios programmatically, anchor field bidirectional conversion API
+
+A semantic, AI-native version of this document in the K2F format is available at https://k2f.dev (https://k2f.dev/v/9bb0729bef5dcc9dae6b88db0943fa795b2b7c65f3f342145ec44a4a6e1a8b41)
